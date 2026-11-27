@@ -5,9 +5,11 @@
   --bg-soft:#f5efe6;
   --btn-hover:#efe7db;
   --line:rgba(58,83,64,.45);
-  --serif:"Noto Serif KR", serif;
-  --mix:Lato, "Noto Serif KR", serif;
-  --myeongjo:"Nanum Myeongjo", serif;
+  --sans:"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --title:"Noto Serif KR", serif;
+  --serif:var(--sans);
+  --mix:var(--sans);
+  --myeongjo:var(--sans);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -48,7 +50,7 @@ ul{list-style:none}
 .feature{text-align:center;padding:12px 10px 10px}
 .feature svg{width:68px;height:68px;color:var(--green)}
 .feature h3{margin-top:20px;font-family:var(--mix);font-size:26px;line-height:39px;font-weight:700;color:var(--green)}
-.feature p{margin-top:28px;font-family:var(--mix);font-size:14px;line-height:26px;font-weight:300}
+.feature p{margin-top:28px;font-family:var(--mix);font-size:14px;line-height:26px;font-weight:400}
 
 /* 3. 센터 소개 */
 .about{min-height:620px;display:flex;align-items:center;background-color:#efe6d8}
@@ -63,7 +65,7 @@ ul{list-style:none}
 /* 섹션 타이틀 */
 .sec-title{text-align:center}
 .sec-title h2{font-family:var(--mix);font-size:36px;line-height:54px;font-weight:700;color:var(--green)}
-.sec-title p{margin-top:2px;font-family:var(--mix);font-size:16px;line-height:24px;font-weight:300}
+.sec-title p{margin-top:2px;font-family:var(--mix);font-size:16px;line-height:24px;font-weight:400}
 .sec-title p.small{font-family:var(--serif);font-size:14px}
 
 /* 4. 상담 프로그램 */
@@ -75,7 +77,7 @@ ul{list-style:none}
 .program-item .vline{width:1px;height:60px;background:linear-gradient(var(--line),transparent);margin:6px 0 4px}
 .program-item .vline:last-child{background:linear-gradient(transparent,var(--line));margin-top:6px}
 .program-item h3{font-family:var(--mix);font-size:28px;line-height:42px;font-weight:700;color:var(--green)}
-.program-item p{margin-top:28px;font-size:14px;line-height:27px;font-weight:300}
+.program-item p{margin-top:28px;font-size:14px;line-height:27px;font-weight:400}
 
 /* 5. 상담 절차 */
 .process{padding:32px 0 26px;background-color:#e9ece2}
@@ -84,28 +86,28 @@ ul{list-style:none}
 .step h3{font-size:32px;line-height:48px;font-weight:700;color:var(--green)}
 .step .num{font-size:22px;color:#000;margin-right:2px}
 .step h3::after{content:"";display:block;width:285px;max-width:90%;height:1px;margin:8px auto 0;background:linear-gradient(90deg,transparent,rgba(0,0,0,.18),transparent)}
-.step p{margin-top:34px;font-size:14px;line-height:27px;font-weight:300}
+.step p{margin-top:34px;font-size:14px;line-height:27px;font-weight:400}
 .process .btn-line{margin-top:44px;color:#333;padding:10px 4px;min-width:151px}
 
 /* 6. 문의 */
 .contact{padding:26px 0 34px;background-color:#eadcc8}
 .contact-grid{display:grid;grid-template-columns:306px 307px 1fr;padding-left:20px}
 .contact h3{font-size:28px;line-height:42px;font-weight:700;color:var(--green);margin-bottom:28px}
-.info li{position:relative;padding-left:20px;font-size:14px;line-height:27px;font-weight:300}
+.info li{position:relative;padding-left:20px;font-size:14px;line-height:27px;font-weight:400}
 .info li i{position:absolute;left:0;top:7px;font-size:13px}
 .info.tight li{line-height:22px;font-weight:400}
 .info.tight li i{top:4px}
 .info li.dot{padding-left:12px}
 .info li.dot::before{content:"•";position:absolute;left:0}
-.hours th{text-align:left;font-weight:300;padding-right:16px}
-.hours th,.hours td{font-size:14px;line-height:27px;font-weight:300}
+.hours th{text-align:left;font-weight:400;padding-right:16px}
+.hours th,.hours td{font-size:14px;line-height:27px;font-weight:400}
 .hours{border-collapse:collapse}
 .notes{margin-top:26px}
 .notes li{font-size:14px;line-height:27px}
 .notes li::before{content:"• "}
 
 /* 푸터 */
-.footer{background:var(--bg-soft);padding:42px 20px 50px;text-align:center;color:var(--green);font-size:13px;line-height:19.5px;font-weight:300}
+.footer{background:var(--bg-soft);padding:42px 20px 50px;text-align:center;color:var(--green);font-size:13px;line-height:19.5px;font-weight:400}
 .footer .copy{margin-top:7px;font-weight:400}
 
 /* ---------- 반응형 ---------- */
@@ -179,7 +181,7 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
 .sub-hero{height:356px;display:flex;align-items:center;background-color:#ece2d3;margin-top:13px}
 .sub-hero .container{width:100%;padding:0 20px}
 .sub-hero h1{font-size:38px;line-height:57px;font-weight:700;color:var(--green)}
-.sub-hero p{margin-top:50px;font-size:15px;line-height:28px;font-weight:300}
+.sub-hero p{margin-top:50px;font-size:15px;line-height:28px;font-weight:400}
 .sub-hero p.narrow{max-width:330px}
 
 /* ---------- 센터 소개 ---------- */
@@ -187,7 +189,7 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
 .intro-inner{display:flex;align-items:center;gap:40px}
 .intro-text{flex:1;padding-left:35px}
 .intro-text .sub{font-size:20px;line-height:30px;margin-top:28px}
-.intro-text .body{margin-top:30px;font-size:14px;line-height:25px;font-weight:300}
+.intro-text .body{margin-top:30px;font-size:14px;line-height:25px;font-weight:400}
 .intro-photo{flex:0 0 613px;height:351px;border:1px solid var(--btn-hover);border-radius:10px;background:#d9cbb5 center/cover no-repeat}
 
 .director{padding:60px 0 50px;background-color:#efe7da}
@@ -202,7 +204,7 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
 .director-card .role{margin-top:20px;font-family:var(--myeongjo);font-size:16px;font-weight:700}
 .director-text{flex:1;padding-top:40px}
 .director-text h3{font-size:24px;line-height:36px;font-weight:700;color:var(--green)}
-.director-text .body{margin-top:32px;font-size:14px;line-height:27px;font-weight:300}
+.director-text .body{margin-top:32px;font-size:14px;line-height:27px;font-weight:400}
 .cv{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:80px}
 .cv h4{font-size:28px;line-height:42px;font-weight:700;color:var(--green)}
 .cv h4 i{font-size:26px;margin-right:4px}
@@ -230,7 +232,7 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
 .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .visit-col{text-align:center}
 .visit-col h2{margin-top:14px;font-size:42px;line-height:63px;font-weight:700;color:var(--green)}
-.visit-col .lead{margin-top:30px;font-size:15px;line-height:28px;font-weight:300}
+.visit-col .lead{margin-top:30px;font-size:15px;line-height:28px;font-weight:400}
 .hours-box{height:300px;display:flex;align-items:center;justify-content:center;border-radius:30px}
 .hours-box dl{display:grid;grid-template-columns:auto auto;column-gap:80px;row-gap:6px;font-size:15px;font-weight:700;color:#526b58;text-align:left}
 .hours-box dt::before{content:"•"}
@@ -248,14 +250,14 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
 .first-photo{position:relative;flex:0 0 510px;height:403px;background:#d9cbb5 center/cover no-repeat}
 .first-text h2{font-size:32px;line-height:48px;font-weight:700;color:var(--green)}
 .first-text h2 i{font-size:30px;margin-right:6px}
-.first-text p{margin-top:26px;font-size:14px;line-height:27px;font-weight:300}
+.first-text p{margin-top:26px;font-size:14px;line-height:27px;font-weight:400}
 .first-text h2 + p{margin-top:30px}
 
 .procedure{padding:12px 0 12px;background-color:#e4ebdf}
 .procedure-head{border-bottom:1px solid #526b58;padding:0 13px 30px}
 .procedure-head h2{font-size:32px;line-height:48px;font-weight:700;color:var(--green)}
 .procedure-head h2 i{font-size:30px}
-.procedure-head p{margin-top:32px;font-size:15px;font-weight:300}
+.procedure-head p{margin-top:32px;font-size:15px;font-weight:400}
 .proc-list{list-style:none}
 .proc-list > li{display:grid;grid-template-columns:400px 1fr;align-items:center;padding:10px 13px 24px;border-bottom:1px dashed #526b58}
 .proc-list > li:last-child{border-bottom:0}
@@ -268,13 +270,13 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
 .privacy-box .vline{width:1px;height:60px;background:linear-gradient(transparent,var(--line))}
 .privacy-box .vline:last-child{background:linear-gradient(var(--line),transparent)}
 .privacy-box h3{margin-top:6px;font-family:var(--mix);font-size:26px;line-height:39px;font-weight:700;color:var(--green)}
-.privacy-box p{margin-top:30px;max-width:440px;font-size:15px;line-height:22.5px;font-weight:300}
+.privacy-box p{margin-top:30px;max-width:440px;font-size:15px;line-height:22.5px;font-weight:400}
 
 /* ---------- 심리검사 ---------- */
 .quote-band{padding:12px 0;background-color:#efe6d8}
 .quote-box{position:relative;margin:0 30px;padding:46px 20px;border:1px solid #526b58;border-radius:20px}
 .quote-box .q{font-size:16px;line-height:47px;font-weight:700}
-.quote-box p{font-size:14px;line-height:27px;font-weight:300}
+.quote-box p{font-size:14px;line-height:27px;font-weight:400}
 .quote-box .q + p{margin-top:34px}
 .quote-band.short .quote-box{padding:30px 20px}
 .quote-band.short .quote-box p{font-size:15px;line-height:54px}
@@ -282,7 +284,7 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
 .tests{padding:40px 0 50px;background-color:#efe9df}
 .big-head h2{font-family:var(--mix);font-size:38px;line-height:57px;font-weight:700;color:var(--green)}
 .big-head h2 i{font-size:36px;margin-right:4px}
-.big-head p{margin-top:24px;font-family:var(--mix);font-size:16px;font-weight:300}
+.big-head p{margin-top:24px;font-family:var(--mix);font-size:16px;font-weight:400}
 .tests .big-head{padding-left:0}
 .detail-head{margin-top:90px;padding-left:13px}
 .detail-head p{font-weight:400}
@@ -293,14 +295,14 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
 .test-card h3{margin-top:6px;font-size:26px;line-height:39px;font-weight:700;color:var(--green)}
 .test-card h3 i,.test-detail h3 i{font-size:24px;margin-right:8px}
 .test-card h3 .n,.test-detail h3 .n{font-size:20px}
-.test-card p{margin-top:30px;font-size:14px;line-height:27px;font-weight:300}
+.test-card p{margin-top:30px;font-size:14px;line-height:27px;font-weight:400}
 .test-details{display:flex;flex-direction:column;gap:12px}
 .test-detail{display:flex;gap:30px;align-items:stretch;border:1px solid #526b58;border-radius:10px;padding:12px 10px 12px 10px}
 .test-detail.rev{flex-direction:row-reverse;padding-left:30px}
 .td-photo{flex:0 0 389px;min-height:195px;border-radius:10px;background:#d9cbb5 center/cover no-repeat}
 .td-body{flex:1}
 .test-detail h3{font-size:26px;line-height:39px;font-weight:700;color:var(--green)}
-.test-detail .desc{margin-top:4px;font-size:14px;line-height:21px;font-weight:300}
+.test-detail .desc{margin-top:4px;font-size:14px;line-height:21px;font-weight:400}
 .td-cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:14px;padding-left:20px}
 .td-cols h4{font-size:24px;line-height:36px;font-weight:700;color:var(--green)}
 .td-cols .bar{margin:4px 0 8px}
@@ -328,13 +330,13 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
 .tc-intro{flex:1}
 .tc-intro h2{font-size:28px;line-height:42px;font-weight:700;color:var(--green)}
 .tc-intro h2 i{font-size:26px;margin-right:6px}
-.tc-intro p{margin-top:30px;font-size:15px;line-height:28px;font-weight:300}
+.tc-intro p{margin-top:30px;font-size:15px;line-height:28px;font-weight:400}
 .tc-photo{flex:0 0 602px;height:188px;border-radius:10px;background:#d9cbb5 center/cover no-repeat}
 .tc-bottom{display:flex;gap:40px;margin-top:40px}
 .tc-meta{flex:0 0 370px;display:flex;flex-direction:column;gap:18px;padding-left:25px}
 .tc-meta li{display:flex;align-items:center;gap:75px}
 .tc-meta strong{display:block;font-family:var(--mix);font-size:28px;line-height:42px;font-weight:700}
-.tc-meta span:not(.round-icon){font-size:16px;font-weight:300}
+.tc-meta span:not(.round-icon){font-size:16px;font-weight:400}
 .tc-effect h3{font-size:28px;line-height:42px;font-weight:700;color:var(--green)}
 .tc-effect .bul{margin-top:24px;max-width:740px}
 .tc-effect .bul li{font-size:14px;line-height:27px}
@@ -429,22 +431,17 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
   .notice-box{flex-direction:column}
 }
 
-/* 상담 문의 버튼: PC는 버튼 하나를 누르면 펼쳐지고, 모바일은 하단 바 */
-.quick-contact{position:fixed;right:24px;bottom:24px;z-index:60;display:flex;flex-direction:column-reverse;align-items:flex-end;gap:8px;font-family:var(--serif)}
-.qc-toggle{border:1px solid var(--green);background:var(--green);color:#fff;font:inherit;font-size:14px;padding:11px 20px;border-radius:4px;cursor:pointer;letter-spacing:.5px}
-.qc-toggle:hover{background:#2f4434}
-.qc-links{display:none;flex-direction:column;background:#fbf8f3;border:1px solid #d8cfc0;border-radius:4px;overflow:hidden}
-.quick-contact.open .qc-links{display:flex}
-.qc-links a{display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:14px;color:var(--green)}
-.qc-links a + a{border-top:1px solid #e6dccb}
-.qc-links a:hover{background:#f1e9dd}
-.qc-links i{width:16px;text-align:center}
+/* 빠른 상담 문의 버튼 (전화 / 문자 / 네이버 톡톡) */
+.quick-contact{position:fixed;right:20px;bottom:24px;z-index:60;display:flex;flex-direction:column;gap:10px}
+.quick-contact a{width:62px;height:62px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--green);color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.15);font-size:11px;transition:transform .2s}
+.quick-contact a:hover{transform:translateY(-2px)}
+.quick-contact a i{font-size:20px}
+.quick-contact .qc-talk{background:#03c75a}
+.quick-contact .qc-talk b{font-family:Arial,sans-serif;font-size:20px;line-height:1}
 @media (max-width:900px){
-  .quick-contact{left:0;right:0;bottom:0;gap:0}
-  .qc-toggle{display:none}
-  .qc-links{display:flex;flex-direction:row;width:100%;border:0;border-top:1px solid #d8cfc0;border-radius:0}
-  .qc-links a{flex:1;justify-content:center;padding:15px 0;font-size:15px}
-  .qc-links a + a{border-top:0;border-left:1px solid #e6dccb}
+  .quick-contact{left:0;right:0;bottom:0;flex-direction:row;gap:0;background:var(--green)}
+  .quick-contact a{flex:1;width:auto;height:54px;border-radius:0;box-shadow:none;flex-direction:row;gap:8px;font-size:15px}
+  .quick-contact a + a{border-left:1px solid rgba(255,255,255,.25)}
   .footer{padding-bottom:90px}
 }
 
@@ -475,20 +472,16 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
   .privacy-foot{padding:12px 20px 16px}
 }
 
-/* ---- 장식 줄이기 / 실제 사진 상단 ---- */
-hr.line{background:rgba(58,83,64,.22);margin:20px 0 32px}
-hr.line.short{background:rgba(58,83,64,.22)}
-.hero .veil,.sub-hero .veil{background:linear-gradient(90deg,rgba(248,244,238,.96) 0%,rgba(248,244,238,.9) 34%,rgba(248,244,238,.45) 62%,rgba(248,244,238,.05) 100%)}
-.hero,.sub-hero{background-size:cover}
-.feature svg{width:60px;height:60px}
-.cc-text{text-align:left;padding:4px 36px 0 30px}
-.counsel-card.rev .cc-text{padding:4px 30px 0 36px}
-.cc-text h2{font-size:30px;line-height:44px}
-.cc-text .q{margin:14px 0 18px;font-family:var(--serif);font-size:16px;line-height:26px;font-weight:700;color:#526b58}
-.cc-text p{line-height:28px}
-.counsel-card{align-items:center}
-.cc-photo{height:240px}
-@media (max-width:900px){
-  .hero .veil,.sub-hero .veil{background:rgba(248,244,238,.86)}
-  .cc-text,.counsel-card.rev .cc-text{padding:8px 6px 0}
-}
+/* ===== 글꼴: 본문·메뉴·버튼 Pretendard, 큰 제목만 Noto Serif KR ===== */
+body{letter-spacing:-.01em;color:#222}
+.hero h1,.sub-hero h1,.sec-title h2,.big-head h2,.about-text h2,.visit-col h2,.first-text h2,.procedure-head h2,.cc-text h2,.tc-intro h2,.name{font-family:var(--title);letter-spacing:-.03em;font-weight:600}
+.logo{font-family:var(--title);font-weight:700;letter-spacing:-.02em}
+.gnb a{font-size:17px;font-weight:500;letter-spacing:-.01em}
+.eyebrow{font-size:16px;font-weight:600;letter-spacing:.02em}
+.hero .lead,.sub-hero p{font-size:16px;line-height:1.85;color:#333}
+.feature h3,.program-item h3,.privacy-box h3,.td-body h3,.proc-list h3,.tc-meta strong{font-weight:700;letter-spacing:-.02em}
+.feature p,.sec-title p,.big-head p,.quote-box p{color:#444}
+.quote-box .q{font-weight:600;letter-spacing:-.02em}
+.cc-text .q{font-weight:600;letter-spacing:-.02em}
+.director-card .role{font-weight:600}
+@media (max-width:900px){.gnb a{font-size:16px}}
