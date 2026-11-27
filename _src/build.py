@@ -8,7 +8,7 @@ SRC = os.path.join(ROOT, '_src')
 
 PAGES = [
     # 파일명, 제목, 메뉴 키, 검색 설명(80~120자 권장)
-    ('index.html', '마음쉼 심리상담센터 | 영등포·당산 심리상담', None,
+    ('index.html', '마음쉼 심리상담센터', None,
      '서울 영등포구 당산역 인근 마음쉼 심리상담센터입니다. 개인·커플/부부·가족·아동·청소년·기업(EAP) 상담과 심리검사, 심리치료를 따뜻한 공감과 전문성으로 함께합니다.'),
     ('about.html', '센터 소개 | 마음쉼 심리상담센터', 'about',
      '13년 이상의 임상 경험을 가진 임상심리전문가 전순란 센터장과 상담사를 소개합니다. 마음쉼의 상담 공간, 상담 시간, 오시는 길을 안내합니다.'),
@@ -120,10 +120,13 @@ FOOTER = '''
   <p class="copy">© 마음쉼 심리상담센터. All Rights Reserved.</p>
 </footer>
 
-<div class="quick-contact" aria-label="빠른 상담 문의">
-  <a href="tel:{{TEL}}" class="qc-tel"><i class="fa fa-phone"></i><span>전화</span></a>
-  <a href="sms:{{TEL}}" class="qc-sms"><i class="fa fa-commenting"></i><span>문자</span></a>
-  {{TALK_BTN}}
+<div class="quick-contact" aria-label="상담 문의">
+  <button type="button" class="qc-toggle" aria-expanded="false">상담 문의</button>
+  <div class="qc-links">
+    <a href="tel:{{TEL}}"><i class="fa fa-phone"></i><span>전화</span></a>
+    <a href="sms:{{TEL}}"><i class="fa fa-commenting-o"></i><span>문자</span></a>
+    {{TALK_BTN}}
+  </div>
 </div>
 
 <dialog class="privacy-modal" aria-labelledby="privacy-title">
@@ -139,6 +142,8 @@ FOOTER = '''
   document.querySelectorAll('.privacy-open').forEach(b => b.addEventListener('click', () => { pm.showModal(); pm.querySelector('.privacy-body').scrollTop = 0; }));
   pm.querySelectorAll('.privacy-close').forEach(b => b.addEventListener('click', () => pm.close()));
   pm.addEventListener('click', e => { if (e.target === pm) pm.close(); });
+  const qc = document.querySelector('.qc-toggle');
+  qc.addEventListener('click', () => { const o = qc.parentElement.classList.toggle('open'); qc.setAttribute('aria-expanded', o); });
   const t = document.querySelector('.menu-toggle');
   t.addEventListener('click', () => {
     const open = document.body.classList.toggle('nav-open');
@@ -153,7 +158,7 @@ PRIVACY = open(os.path.join(SRC, 'privacy.html'), encoding='utf-8').read().strip
 
 for fname, title, key, desc in PAGES:
     body = open(os.path.join(SRC, fname), encoding='utf-8').read().strip()
-    talk = (f'<a href="{TALK_URL}" class="qc-talk" target="_blank" rel="noopener"><b>N</b><span>톡톡</span></a>' if TALK_URL else '')
+    talk = (f'<a href="{TALK_URL}" target="_blank" rel="noopener"><i class="fa fa-comments-o"></i><span>네이버 톡톡</span></a>' if TALK_URL else '')
     body = body.replace('{{TEL}}', TEL.replace('-', '')).replace('{{TEL_LABEL}}', TEL)
     url = SITE_URL + '/' + ('' if fname == 'index.html' else fname)
     html = HEAD.format(title=title, key=key or 'home', desc=desc, url=url, site=SITE_NAME,

@@ -429,17 +429,22 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
   .notice-box{flex-direction:column}
 }
 
-/* 빠른 상담 문의 버튼 (전화 / 문자 / 네이버 톡톡) */
-.quick-contact{position:fixed;right:20px;bottom:24px;z-index:60;display:flex;flex-direction:column;gap:10px}
-.quick-contact a{width:62px;height:62px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--green);color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.15);font-size:11px;transition:transform .2s}
-.quick-contact a:hover{transform:translateY(-2px)}
-.quick-contact a i{font-size:20px}
-.quick-contact .qc-talk{background:#03c75a}
-.quick-contact .qc-talk b{font-family:Arial,sans-serif;font-size:20px;line-height:1}
+/* 상담 문의 버튼: PC는 버튼 하나를 누르면 펼쳐지고, 모바일은 하단 바 */
+.quick-contact{position:fixed;right:24px;bottom:24px;z-index:60;display:flex;flex-direction:column-reverse;align-items:flex-end;gap:8px;font-family:var(--serif)}
+.qc-toggle{border:1px solid var(--green);background:var(--green);color:#fff;font:inherit;font-size:14px;padding:11px 20px;border-radius:4px;cursor:pointer;letter-spacing:.5px}
+.qc-toggle:hover{background:#2f4434}
+.qc-links{display:none;flex-direction:column;background:#fbf8f3;border:1px solid #d8cfc0;border-radius:4px;overflow:hidden}
+.quick-contact.open .qc-links{display:flex}
+.qc-links a{display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:14px;color:var(--green)}
+.qc-links a + a{border-top:1px solid #e6dccb}
+.qc-links a:hover{background:#f1e9dd}
+.qc-links i{width:16px;text-align:center}
 @media (max-width:900px){
-  .quick-contact{left:0;right:0;bottom:0;flex-direction:row;gap:0;background:var(--green)}
-  .quick-contact a{flex:1;width:auto;height:54px;border-radius:0;box-shadow:none;flex-direction:row;gap:8px;font-size:15px}
-  .quick-contact a + a{border-left:1px solid rgba(255,255,255,.25)}
+  .quick-contact{left:0;right:0;bottom:0;gap:0}
+  .qc-toggle{display:none}
+  .qc-links{display:flex;flex-direction:row;width:100%;border:0;border-top:1px solid #d8cfc0;border-radius:0}
+  .qc-links a{flex:1;justify-content:center;padding:15px 0;font-size:15px}
+  .qc-links a + a{border-top:0;border-left:1px solid #e6dccb}
   .footer{padding-bottom:90px}
 }
 
@@ -468,4 +473,22 @@ hr.line.tiny{width:71px;margin:0 auto 34px;background:rgba(0,0,0,.6)}
   .privacy-body{padding:44px 20px 16px}
   .privacy-body h2{font-size:22px}
   .privacy-foot{padding:12px 20px 16px}
+}
+
+/* ---- 장식 줄이기 / 실제 사진 상단 ---- */
+hr.line{background:rgba(58,83,64,.22);margin:20px 0 32px}
+hr.line.short{background:rgba(58,83,64,.22)}
+.hero .veil,.sub-hero .veil{background:linear-gradient(90deg,rgba(248,244,238,.96) 0%,rgba(248,244,238,.9) 34%,rgba(248,244,238,.45) 62%,rgba(248,244,238,.05) 100%)}
+.hero,.sub-hero{background-size:cover}
+.feature svg{width:60px;height:60px}
+.cc-text{text-align:left;padding:4px 36px 0 30px}
+.counsel-card.rev .cc-text{padding:4px 30px 0 36px}
+.cc-text h2{font-size:30px;line-height:44px}
+.cc-text .q{margin:14px 0 18px;font-family:var(--serif);font-size:16px;line-height:26px;font-weight:700;color:#526b58}
+.cc-text p{line-height:28px}
+.counsel-card{align-items:center}
+.cc-photo{height:240px}
+@media (max-width:900px){
+  .hero .veil,.sub-hero .veil{background:rgba(248,244,238,.86)}
+  .cc-text,.counsel-card.rev .cc-text{padding:8px 6px 0}
 }
