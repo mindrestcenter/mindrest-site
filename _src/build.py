@@ -29,7 +29,7 @@ SITE_NAME = '마음쉼 심리상담센터'
 OG_IMAGE = 'img/og-image.jpg'   # 카카오톡·SNS 공유 미리보기 이미지 (1200x630)
 GOOGLE_VERIFY = ''   # 구글 서치콘솔 HTML 태그의 content 값
 NAVER_VERIFY = ''    # 네이버 서치어드바이저 HTML 태그의 content 값
-GA_ID = ''           # 구글 애널리틱스 4 측정 ID (예: G-XXXXXXXXXX). 비우면 분석 코드가 들어가지 않습니다.
+GA_ID = 'G-Q0RQJQTWGX'         # 구글 애널리틱스 4 측정 ID (예: G-XXXXXXXXXX). 비우면 분석 코드가 들어가지 않습니다.
 # ---------------------------------------------------------------
 
 # ---- 연락처 설정: 여기만 바꾸고 build.py를 다시 실행하세요 ----
