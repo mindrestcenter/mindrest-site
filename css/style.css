@@ -485,3 +485,23 @@ body{letter-spacing:-.01em;color:#222}
 .cc-text .q{font-weight:600;letter-spacing:-.02em}
 .director-card .role{font-weight:600}
 @media (max-width:900px){.gnb a{font-size:16px}}
+
+/* ===== 하단 문의 영역: 배경 그림 위에서 잘 보이도록 ===== */
+.contact{padding:56px 0 60px}
+.contact .veil{background:rgba(234,220,200,.45)}
+.contact-grid{position:relative;max-width:1185px;padding:40px 44px;column-gap:28px;grid-template-columns:300px 280px 1fr;background:rgba(251,248,243,.94);border:1px solid rgba(58,83,64,.18);border-radius:18px;box-shadow:0 10px 30px rgba(58,83,64,.10)}
+.contact h3{font-size:24px;line-height:1.4;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid rgba(58,83,64,.25)}
+.contact .info li,.contact .hours th,.contact .hours td,.contact .notes li{font-size:15px;line-height:1.85;color:#222}
+.contact .info.tight li{line-height:1.7}
+.contact .info li i{color:var(--green);top:8px}
+.contact .info a[href^="tel:"]{font-size:20px;font-weight:700;color:var(--green);letter-spacing:.01em}
+.contact .hours th{font-weight:600;color:var(--green)}
+.contact .info li:has(> i.fa){margin-top:8px;font-weight:600;color:var(--green)}
+.contact .notes{margin-top:18px;color:#444}
+@media (max-width:900px){
+  .contact{padding:28px 0 96px}
+  .contact-grid{margin:0 16px;padding:28px 22px;row-gap:30px;grid-template-columns:1fr}
+  .contact h3{font-size:21px}
+  .contact .info a{overflow-wrap:anywhere}
+  .contact .info li.dot br{display:none}
+}
