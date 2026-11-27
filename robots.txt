@@ -3,4 +3,4 @@ Allow: /
 Disallow: /_src/
 Disallow: /img-original/
 
-Sitemap: https://USERNAME.github.io/mindrest-site/sitemap.xml
+Sitemap: https://mindrestcenter.github.io/mindrest-site/sitemap.xml

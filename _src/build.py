@@ -24,7 +24,7 @@ PAGES = [
 
 # ---- 사이트 주소 / 검색 등록 / 방문자 분석 설정 ----
 # 끝에 / 없이. GitHub Pages면 'https://아이디.github.io/저장소이름', 도메인을 연결하면 'https://도메인'
-SITE_URL = 'https://USERNAME.github.io/mindrest-site'
+SITE_URL = 'https://mindrestcenter.github.io/mindrest-site'
 SITE_NAME = '마음쉼 심리상담센터'
 OG_IMAGE = 'img/og-image.jpg'   # 카카오톡·SNS 공유 미리보기 이미지 (1200x630)
 GOOGLE_VERIFY = ''   # 구글 서치콘솔 HTML 태그의 content 값
